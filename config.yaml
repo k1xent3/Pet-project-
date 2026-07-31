@@ -1,0 +1,52 @@
+seed: 42
+
+data:
+  mask_path: data/payload.json
+  decoded_mask_path: data/decoded_mask.npy
+  classes_path: data/classes.yaml
+  crop_to_terminals: true
+  crop_padding: 10
+
+logging:
+  level: INFO
+
+eval:
+  max_terminals: 5
+  seed_offset: 0
+
+env:
+  root: [55, 55]
+  terminals:
+    - [10, 10]
+    - [100, 100]
+    - [150, 200]
+    - [111, 30]
+    - [115, 212]
+    - [196, 250]
+    - [353, 150]
+  connectivity: 4
+
+train:
+  episodes: 20
+  lr: 0.001
+  hidden_dim: 16
+  gamma: 0.99
+  steps_per_update: 100
+  entropy_coef: 0.02
+  reward_shaping:
+    step_penalty: -0.01
+    completion_bonus: 1.0
+  pretrain_episodes: 20
+  pretrain_epochs: 1
+  pretrain_lr: 0.001
+  pretrain_max_steps: 20
+  pretrain_train_gcn: true
+  pretrain_max_seconds: 300
+  pretrain_max_episode_seconds: 120
+  curriculum:
+    start_terminals: 5
+    step_terminals: 5
+    block_episodes: 10
+    eval_episodes: 5
+    eval_offset: 100000
+    max_terminals: 25

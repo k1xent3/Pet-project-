@@ -1,0 +1,27 @@
+[2026-01-15 08:55:30] train start: config=config.yaml out_dir=runs\demo
+[2026-01-15 08:57:23] train start: config=config.yaml out_dir=runs\demo
+[2026-01-15 09:02:30] train start: config=config.yaml out_dir=runs\demo
+[2026-01-15 09:06:07] train start: config=config.yaml out_dir=runs\demo
+[2026-01-16 11:31:35] eval start: config=config.yaml checkpoint=runs\demo\policy.pt episodes=5
+[2026-01-16 11:34:02] eval start: config=config.yaml checkpoint=runs\demo\policy.pt episodes=5
+[2026-01-17 10:58:12] eval start: config=config.yaml checkpoint=runs\3\policy.pt episodes=5
+[2026-01-17 11:18:32] eval end: stats_path=runs\3\eval.json mean_cost=28.5 baseline_mean_cost=None passes_baseline=False
+[2026-01-17 12:25:53] train start: config=config.yaml out_dir=runs\demo
+[2026-01-17 12:37:33] train start: config=config.yaml out_dir=runs\demo
+[2026-01-17 12:42:18] train start: config=config.yaml out_dir=runs\demo
+[2026-01-17 22:33:05] train start: config=config.yaml out_dir=runs\demo
+[2026-01-17 22:34:32] train start: config=config.yaml out_dir=runs\demo
+[2026-01-19 19:01:04] eval start: config=config.yaml checkpoint=runs\4\policy episodes=1
+[2026-01-19 19:02:15] eval start: config=config.yaml checkpoint=runs\4\policy.pt episodes=1
+[2026-01-19 19:17:39] eval start: config=config.yaml checkpoint=runs\4\policy.pt episodes=1
+[2026-01-19 19:19:20] eval start: config=config.yaml checkpoint=runs\4\policy.pt episodes=1
+[2026-01-19 20:22:03] eval start: config=config.yaml checkpoint=runs\4\policy.pt episodes=1
+[2026-01-19 20:22:59] eval start: config=config.yaml checkpoint=policy.pt episodes=1
+[2026-01-19 20:24:24] eval start: config=config.yaml checkpoint=runs\policy.pt episodes=1
+[2026-01-19 20:25:45] eval start: config=config.yaml checkpoint=runs\policy.pt episodes=1
+[2026-01-20 08:41:13] eval start: config=config.yaml checkpoint=runs\policy.pt episodes=1
+[2026-01-20 11:15:18] eval start: config=config.yaml checkpoint=runs\4\policy.pt episodes=1
+[2026-01-20 11:26:49] eval start: config=config.yaml checkpoint=runs\policy.pt episodes=1
+[2026-01-21 10:29:59] eval start: config=config.yaml checkpoint=runs\policy.pt episodes=1
+[2026-01-29 08:50:35] eval start: config=config.yaml checkpoint=runs\demo\policy.pt episodes=5
+[2026-01-29 08:51:38] eval start: config=config.yaml checkpoint=runs\demo\policy.pt episodes=5

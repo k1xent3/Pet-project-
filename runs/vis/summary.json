@@ -1,0 +1,310 @@
+{
+  "mask": "data\\demo_mask.csv",
+  "classes": "data\\classes.yaml",
+  "root": [
+    5,
+    5
+  ],
+  "episodes": [
+    {
+      "terminals": [
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "costs": {
+        "greedy_closest": 18.5,
+        "random_order": 23.5,
+        "sequential_order": 18.5,
+        "farthest_order": 23.5
+      }
+    },
+    {
+      "terminals": [
+        [
+          9,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "costs": {
+        "greedy_closest": 22.5,
+        "random_order": 22.5,
+        "sequential_order": 22.5,
+        "farthest_order": 22.5
+      }
+    },
+    {
+      "terminals": [
+        [
+          7,
+          2
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "costs": {
+        "greedy_closest": 24.0,
+        "random_order": 25.0,
+        "sequential_order": 25.0,
+        "farthest_order": 25.0
+      }
+    },
+    {
+      "terminals": [
+        [
+          8,
+          2
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "costs": {
+        "greedy_closest": 24.5,
+        "random_order": 26.0,
+        "sequential_order": 26.0,
+        "farthest_order": 28.5
+      }
+    },
+    {
+      "terminals": [
+        [
+          9,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "costs": {
+        "greedy_closest": 16.0,
+        "random_order": 19.5,
+        "sequential_order": 16.0,
+        "farthest_order": 16.5
+      }
+    },
+    {
+      "terminals": [
+        [
+          0,
+          8
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "costs": {
+        "greedy_closest": 23.0,
+        "random_order": 22.0,
+        "sequential_order": 24.0,
+        "farthest_order": 24.0
+      }
+    },
+    {
+      "terminals": [
+        [
+          3,
+          7
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          8,
+          4
+        ]
+      ],
+      "costs": {
+        "greedy_closest": 14.0,
+        "random_order": 15.5,
+        "sequential_order": 14.5,
+        "farthest_order": 15.5
+      }
+    },
+    {
+      "terminals": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "costs": {
+        "greedy_closest": 22.0,
+        "random_order": 24.0,
+        "sequential_order": 23.0,
+        "farthest_order": 26.0
+      }
+    },
+    {
+      "terminals": [
+        [
+          1,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "costs": {
+        "greedy_closest": 21.0,
+        "random_order": 21.5,
+        "sequential_order": 21.0,
+        "farthest_order": 24.5
+      }
+    },
+    {
+      "terminals": [
+        [
+          2,
+          9
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "costs": {
+        "greedy_closest": 21.0,
+        "random_order": 21.0,
+        "sequential_order": 24.0,
+        "farthest_order": 26.0
+      }
+    }
+  ]
+}

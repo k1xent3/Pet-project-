@@ -1,0 +1,13 @@
+classes:
+  0:
+    name: ground
+    cost: 1.0
+    forbidden: false
+  1:
+    name: forest
+    cost: 2.0
+    forbidden: false
+  2:
+    name: blocked
+    cost: 9999.0
+    forbidden: true
